@@ -1,0 +1,23 @@
+{
+  "name": "realtime-device-track",
+  "version": "1.0.0",
+  "description": "Real time device location tracking",
+  "main": "index.js",
+  "type":"module",
+  "scripts": {
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "socket",
+    "node",
+    "express"
+  ],
+  "author": "Adil Khan",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10",
+    "socket.io": "^4.8.1"
+  }
+}
